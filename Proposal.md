@@ -12,7 +12,7 @@
     -Can be managed professionally by plant species
     -Weather information allows plants to be grown in the right way
     - Connecting the purchase site for plant management
-    - Cute API to improve app satisfaction
+    - Cute GUI to improve app satisfaction
     - A diary of my plant can be written
 7. Technologies
     - Weather API
