@@ -22,10 +22,10 @@
     - Toast, Banner notification
     - Naver shopping interlocked
 8. Role
-    -김규연: Create final report, widget implementation
-    -김주현: proposal presentation, widget implementation
-    -김하경: Create PPT, GUI widget implementation, Design
-    -이소라: Final presentation, External data interlock
+    - 김규연: Create final report, widget implementation
+    - 김주현: proposal presentation, widget implementation
+    - 김하경: Create PPT, GUI widget implementation, Design
+    - 이소라: Final presentation, External data interlock
 9. Timeline
 -	April 6th ~ April 19th: term project idea & detail selection
 -	April 20th ~ April 24th Project presentation preparation for proposal
